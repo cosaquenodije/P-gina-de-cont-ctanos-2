@@ -1,0 +1,39 @@
+<%- include("templates/header.ejs") %>
+
+<h1 class="text-primary-custom">Contáctanos</h1>
+
+<% if (mensaje) { %>
+  <div class="alert-info-custom"><%= mensaje %></div>
+<% } %>
+
+<form method="POST" action="/contacto" class="m-top-20">
+  <div class="form-group">
+    <label for="nombre" class="form-label">Nombre:</label>
+    <input 
+      type="text" 
+      class="form-control" 
+      id="nombre" 
+      name="nombre" 
+      placeholder="Escribe tu nombre" 
+      required>
+  </div>
+
+  <div class="form-group">
+    <label for="edad" class="form-label">Edad:</label>
+    <input 
+      type="number" 
+  
+      class="form-control" 
+      id="edad" 
+      name="edad" 
+      placeholder="Ingresa tu edad">
+  </div>
+
+  <button type="submit" class="btn-primary-custom">Enviar</button>
+</form>
+
+<p class="m-top-20">
+  Si deseas comunicarte con nosotros, completa el formulario y te responderemos pronto.
+</p>
+
+<%- include("templates/footer.ejs") %>

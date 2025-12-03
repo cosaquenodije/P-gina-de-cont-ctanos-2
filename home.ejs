@@ -1,0 +1,43 @@
+<%- include("templates/header.ejs") %>
+    <h1 class="text-primary-custom">Inicio</h1>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+Recusandae illo, aliquid distinctio est vero blanditiis esse doloremque at nostrum iure aliquam suscipit.
+Magni deserunt id, eligendi exercitationem error voluptatibus alias.</p>
+
+<%
+		var a = 5
+		var b = 10
+		var c = a + b
+		var texto = "Hola es el valor de una variable"
+	%>
+	<%= "La suma de a + b es: " + c %>
+	<a href="/info/<%=c %>/<%= texto %>">Enviar datos</a>
+
+	<ul>
+		<% artistas.forEach((artista) => { %>
+			<li><%= artista %></li>
+		<% });
+%>
+	</ul>
+
+	<div class="custom-table-container m-top-20" >
+		<table class="custom-table">
+		<thead>
+			<tr>
+				<th>Artistas</th>
+			</tr>
+		</thead>
+		<tbody>
+			<% artistas.forEach((artista) => { %>
+				<tr>
+					<td><%= artista %></td>
+				</tr>
+			<% });
+%>
+		</tbody>
+
+	</table>
+	</div>
+	
+
+<%- include("templates/footer.ejs") %>
